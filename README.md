@@ -15,7 +15,7 @@ This repository contains a standalone ROS 2 Humble package written in Python tha
    \`\`\`
 2. Clone this repository directly into the `src` folder:
    \`\`\`bash
-   git clone https://github.com/your-username/collision-safety-system.git collision_system
+   git clone https://github.com/duadelhath22-creator/collision-safety-system.git collision_system
    \`\`\`
 3. Build and source the workspace:
    \`\`\`bash
